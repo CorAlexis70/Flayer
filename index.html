@@ -1381,15 +1381,9 @@
       box-shadow: 0 5px 14px rgba(0, 0, 0, 0.45);
     }
     
-    /* PLANTILLA 14 (ESTILO FOTO REAL CANVA + GRADIENTE TRASLÚCIDO) */
+    /* PLANTILLA 14 (RÉPLICA EXACTA CANVA: GRADIENTE VERDE-AZUL + BORDES BORDÓ/BLANCO) */
     .tpl-14 .flyer-overlay {
-      background: linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0) 0%,
-        rgba(255, 255, 255, 0) 60%,
-        rgba(255, 255, 255, 0.25) 82%,
-        rgba(255, 255, 255, 0.55) 100%
-      );
+      background: transparent;
     }
     .tpl-14 .logo-badge {
       position: absolute;
@@ -1403,15 +1397,22 @@
       bottom: 12px;
       left: 12px;
       right: 12px;
-      background: linear-gradient(
-        180deg,
-        rgba(255, 255, 255, 0.14) 0%,
-        rgba(255, 255, 255, 0.42) 38%,
-        rgba(255, 255, 255, 0.72) 100%
-      );
-      backdrop-filter: blur(2.5px);
-      -webkit-backdrop-filter: blur(2.5px);
-      border-radius: 24px;
+      background:
+        linear-gradient(
+          180deg,
+          rgba(255, 255, 255, 0.05) 0%,
+          rgba(255, 255, 255, 0.25) 55%,
+          rgba(255, 255, 255, 0.45) 100%
+        ),
+        linear-gradient(
+          105deg,
+          rgba(182, 214, 174, 0.56) 0%,
+          rgba(232, 238, 244, 0.52) 48%,
+          rgba(168, 198, 232, 0.64) 100%
+        );
+      backdrop-filter: blur(2px);
+      -webkit-backdrop-filter: blur(2px);
+      border-radius: 26px;
       padding: 10px 10px 12px;
       text-align: center;
       box-shadow: none;
@@ -1422,10 +1423,11 @@
       font-weight: 900;
       letter-spacing: -1.5px;
       color: #ffffff;
-      -webkit-text-stroke: 6.5px #9e1116;
+      -webkit-text-fill-color: #ffffff;
+      -webkit-text-stroke: 7px #7b0b12;
       paint-order: stroke fill;
       stroke-linejoin: round;
-      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.32);
       line-height: 0.98;
     }
     .tpl-14 .p14-specs-line {
@@ -1434,11 +1436,12 @@
       font-size: 19px;
       font-weight: 900;
       font-style: italic;
-      color: #9e1116;
-      -webkit-text-stroke: 3.5px #ffffff;
+      color: #7b0b12;
+      -webkit-text-fill-color: #7b0b12;
+      -webkit-text-stroke: 3.8px #ffffff;
       paint-order: stroke fill;
       stroke-linejoin: round;
-      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.28);
       line-height: 1.12;
     }
     .tpl-14 .p14-sistema {
@@ -1446,8 +1449,9 @@
       font-family: 'Montserrat', sans-serif;
       font-size: 21px;
       font-weight: 900;
-      color: #9e1116;
-      -webkit-text-stroke: 4px #ffffff;
+      color: #ffffff;
+      -webkit-text-fill-color: #ffffff;
+      -webkit-text-stroke: 4px #334155;
       paint-order: stroke fill;
       stroke-linejoin: round;
       text-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
@@ -1456,14 +1460,15 @@
     .tpl-14 .p14-platea-highlight {
       margin-top: 3px;
       font-family: 'Montserrat', sans-serif;
-      font-size: 34px;
+      font-size: 35px;
       font-weight: 900;
       letter-spacing: -0.5px;
-      color: #9e1116;
-      -webkit-text-stroke: 5px #ffffff;
+      color: #7b0b12;
+      -webkit-text-fill-color: #7b0b12;
+      -webkit-text-stroke: 5.5px #ffffff;
       paint-order: stroke fill;
       stroke-linejoin: round;
-      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.35);
+      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.32);
       line-height: 1.04;
     }
   </style>

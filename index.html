@@ -538,7 +538,7 @@
       height: 68px;
     }
 
-        /* PLANTILLA 2 */
+    /* PLANTILLA 2 */
     .tpl-2 .flyer-overlay {
       background: linear-gradient(
         180deg,
@@ -576,6 +576,7 @@
       padding: 10px 12px; border-radius: 10px; font-size: 12px; font-weight: 700;
       box-shadow: 0 6px 16px rgba(0,0,0,0.3);
     }
+
     /* PLANTILLA 3 */
     .tpl-3 .flyer-overlay {
       background: linear-gradient(
@@ -1237,12 +1238,238 @@
       overflow: hidden;
       text-overflow: ellipsis;
     }
+
+    /* PLANTILLA 13 (ESTILO PROMO DORADA + FICHA INFERIOR) */
+    .tpl-13 .flyer-overlay {
+      background: linear-gradient(
+        180deg,
+        rgba(10, 18, 32, 0.72) 0%,
+        rgba(10, 18, 32, 0.22) 34%,
+        rgba(10, 18, 32, 0.08) 56%,
+        rgba(10, 18, 32, 0.88) 100%
+      );
+    }
+    .tpl-13 .p13-top {
+      padding: 14px 18px 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+    .tpl-13 .p13-header-row {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .tpl-13 .logo-badge {
+      width: 44px;
+      height: 44px;
+    }
+    .tpl-13 .p13-spacer {
+      width: 44px;
+      flex-shrink: 0;
+    }
+    .tpl-13 .p13-model-lbl {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 13px;
+      font-weight: 900;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+      color: #ffffff;
+      text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85);
+    }
+    .tpl-13 .p13-name {
+      margin-top: 2px;
+      font-family: 'Rubik', sans-serif;
+      font-size: 32px;
+      font-weight: 900;
+      text-transform: uppercase;
+      color: var(--dorado);
+      -webkit-text-stroke: 2px var(--azul-marino);
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      text-shadow: 0 4px 12px rgba(0, 0, 0, 0.65);
+      line-height: 1.02;
+      max-width: 410px;
+    }
+    .tpl-13 .p13-m2 {
+      margin-top: 3px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 20px;
+      font-weight: 900;
+      color: #ffffff;
+      text-shadow: 0 3px 10px rgba(0, 0, 0, 0.85);
+      line-height: 1.08;
+    }
+    .tpl-13 .p13-price-caption {
+      margin-top: 5px;
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #f8fafc;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.9);
+    }
+    .tpl-13 .p13-price-pill {
+      margin-top: 4px;
+      background: linear-gradient(180deg, #ffd43b 0%, var(--dorado) 100%);
+      color: #0f172a;
+      border: 2px solid #ffffff;
+      border-radius: 10px;
+      padding: 4px 16px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 25px;
+      font-weight: 900;
+      line-height: 1.08;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    }
+    .tpl-13 .p13-bottom {
+      position: absolute;
+      bottom: 12px;
+      left: 14px;
+      right: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .tpl-13 .p13-card {
+      background: rgba(15, 23, 42, 0.86);
+      border: 1.5px solid rgba(245, 197, 24, 0.72);
+      border-radius: 10px;
+      padding: 8px 11px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.5);
+    }
+    .tpl-13 .p13-card-title {
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      text-transform: uppercase;
+      color: var(--dorado);
+      margin-bottom: 4px;
+    }
+    .tpl-13 .p13-specs {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 3px 10px;
+      font-size: 10px;
+      font-weight: 700;
+      color: #f8fafc;
+      line-height: 1.25;
+    }
+    .tpl-13 .p13-specs span {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    .tpl-13 .p13-specs span::before {
+      content: "✔ ";
+      color: var(--dorado);
+      font-weight: 900;
+    }
+    .tpl-13 .p13-promo-bar {
+      background: linear-gradient(90deg, var(--rojo-oscuro) 0%, var(--rojo) 50%, var(--rojo-oscuro) 100%);
+      color: #ffffff;
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 10px;
+      font-weight: 900;
+      letter-spacing: 0.6px;
+      text-transform: uppercase;
+      text-align: center;
+      box-shadow: 0 5px 14px rgba(0, 0, 0, 0.45);
+    }
+
+    /* PLANTILLA 14 (ESTILO FOTO REAL LIMPIA + BLOQUE INFERIOR IMPACTO) */
+    .tpl-14 .flyer-overlay {
+      background: linear-gradient(
+        180deg,
+        rgba(0, 0, 0, 0) 0%,
+        rgba(0, 0, 0, 0) 56%,
+        rgba(255, 255, 255, 0.22) 72%,
+        rgba(255, 255, 255, 0.58) 100%
+      );
+    }
+    .tpl-14 .logo-badge {
+      position: absolute;
+      top: 16px;
+      right: 16px;
+      width: 66px;
+      height: 66px;
+    }
+    .tpl-14 .p14-bottom-wrap {
+      position: absolute;
+      bottom: 14px;
+      left: 14px;
+      right: 14px;
+      background: linear-gradient(
+        180deg,
+        rgba(255, 255, 255, 0.56) 0%,
+        rgba(255, 255, 255, 0.78) 100%
+      );
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      border-radius: 18px;
+      padding: 12px 14px 13px;
+      text-align: center;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.18);
+    }
+    .tpl-14 .p14-price {
+      font-family: 'Montserrat', sans-serif;
+      font-size: 40px;
+      font-weight: 900;
+      letter-spacing: -0.5px;
+      color: #c8161d;
+      -webkit-text-stroke: 4px #ffffff;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.38);
+      line-height: 1.02;
+    }
+    .tpl-14 .p14-specs-line {
+      margin-top: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 16.5px;
+      font-weight: 900;
+      font-style: italic;
+      color: #c8161d;
+      -webkit-text-stroke: 3px #ffffff;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.35);
+      line-height: 1.15;
+    }
+    .tpl-14 .p14-sistema {
+      margin-top: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 18.5px;
+      font-weight: 900;
+      color: #334155;
+      -webkit-text-stroke: 3.5px #ffffff;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      text-shadow: 0 2px 6px rgba(0, 0, 0, 0.32);
+      line-height: 1.12;
+    }
+    .tpl-14 .p14-platea-highlight {
+      margin-top: 4px;
+      font-family: 'Montserrat', sans-serif;
+      font-size: 27px;
+      font-weight: 900;
+      color: #c8161d;
+      -webkit-text-stroke: 3.8px #ffffff;
+      paint-order: stroke fill;
+      stroke-linejoin: round;
+      text-shadow: 0 3px 8px rgba(0, 0, 0, 0.38);
+      line-height: 1.06;
+    }
   </style>
 </head>
 <body>
 
   <aside class="sidebar">
-    <h1>Generador de Flyers (12 Plantillas)</h1>
+    <h1>Generador de Flyers (14 Plantillas)</h1>
 
     <div class="field">
       <label>Render (URL desde AppSheet o Archivo Local)</label>
@@ -1324,7 +1551,7 @@ Cocina Comedor
     </div>
 
     <div class="field">
-      <label>Elegí una de las 12 Plantillas</label>
+      <label>Elegí una de las 14 Plantillas</label>
       <div class="templates-grid" id="tpl-selector">
         <button type="button" class="tpl-btn active" data-tpl="1">1. Cintas Clásicas</button>
         <button type="button" class="tpl-btn" data-tpl="2">2. Promo Píldora</button>
@@ -1338,6 +1565,8 @@ Cocina Comedor
         <button type="button" class="tpl-btn" data-tpl="10">10. Estado WhatsApp</button>
         <button type="button" class="tpl-btn" data-tpl="11">11. Estilo Hero / Vecta</button>
         <button type="button" class="tpl-btn" data-tpl="12">12. Promo Comercial</button>
+        <button type="button" class="tpl-btn" data-tpl="13">13. Promo Dorada</button>
+        <button type="button" class="tpl-btn" data-tpl="14">14. Foto Real Impacto</button>
       </div>
     </div>
 
@@ -1583,7 +1812,8 @@ Cocina Comedor
         .map(item => item.trim())
         .filter(Boolean)
         .map(item => item.replace(/^SUPERFICIE TOTAL\s+(\d+(?:[.,]\d+)?)m2$/i, (_, n) => `SUPERFICIE TOTAL ${Math.round(parseFloat(String(n).replace(",", ".")))}m2`))
-        .join("\n");
+        .join("
+");
       if (formattedSpecs) {
         document.getElementById("in-specs").value = formattedSpecs;
       }
@@ -1610,7 +1840,8 @@ Cocina Comedor
         lblPlatea,
         lblGris,
         promo: document.getElementById("in-promo").value,
-        specs: document.getElementById("in-specs").value.split("\n").filter(Boolean)
+        specs: document.getElementById("in-specs").value.split("
+").filter(Boolean)
       };
     }
 
@@ -1624,6 +1855,10 @@ Cocina Comedor
       const logoHtml = `<div class="logo-badge"><img src="${logoSrc}" alt="Logo" crossorigin="anonymous" onerror="this.onerror=null;this.src='${fallbackLogoSvg}';"></div>`;
       const m2Num = String(d.m2 || "").replace(/m2$/i, "").trim();
       const m2Label = m2Num ? `${m2Num} METROS CUADRADOS` : `MODELO ${String(d.modelo || "").toUpperCase()}`;
+
+      // Preparar resumen compacto para Plantilla 14 (ej: "2 Dormitorios - 40m2")
+      const dormLine = d.specs.find(s => /dormitorio|ambiente|monoambiente/i.test(s)) || d.specs.find(s => !/^superficie/i.test(s)) || "";
+      const p14SpecsSummary = [dormLine, d.m2].filter(Boolean).join(" - ");
 
       const templates = {
         "1": `
@@ -1831,6 +2066,37 @@ Cocina Comedor
               <div class="p12-cta-main">PROYECTO HOY</div>
             </div>
             <div class="p12-specs-bar">${d.specs.join(" • ")}</div>
+          </div>
+        `,
+        "13": `
+          <div class="p13-top">
+            <div class="p13-header-row">
+              ${logoHtml}
+              <div class="p13-model-lbl">MODELO</div>
+              <div class="p13-spacer"></div>
+            </div>
+            <div class="p13-name">${String(d.modelo || "").toUpperCase()}</div>
+            <div class="p13-m2">${d.m2 || ""}</div>
+            <div class="p13-price-caption">VALOR PROMOCIONAL • LLAVE EN MANO</div>
+            <div class="p13-price-pill">${d.llave}</div>
+          </div>
+          <div class="p13-bottom">
+            <div class="p13-card">
+              <div class="p13-card-title">INCLUYE • ${d.tipologia || ""} ${d.estructura ? "• " + d.estructura : ""}</div>
+              <div class="p13-specs">
+                ${d.specs.map(s => `<span title="${s}">${s}</span>`).join("")}
+              </div>
+            </div>
+            <div class="p13-promo-bar">${d.promo || "TODO INCLUIDO • CONSULTÁ HOY"}</div>
+          </div>
+        `,
+        "14": `
+          ${logoHtml}
+          <div class="p14-bottom-wrap">
+            <div class="p14-price">${d.platea}</div>
+            ${p14SpecsSummary ? `<div class="p14-specs-line">${p14SpecsSummary}</div>` : ""}
+            <div class="p14-sistema">${d.estructura || "Sistema EIFS - Revestimiento Exterior Terminado"}</div>
+            <div class="p14-platea-highlight">Incluye la Platea</div>
           </div>
         `
       };
